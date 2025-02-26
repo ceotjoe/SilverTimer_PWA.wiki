@@ -1,3 +1,5 @@
+# Adding SilverTimer to Your Home Screen on Android
+
 This guide explains how to add SilverTimer to your Android device’s home screen using Chrome.
 
 1. **Open Chrome:** Launch the Chrome browser on your Android device.
